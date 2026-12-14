@@ -1,0 +1,14 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# Editor / IDE / OS artifacts
+.DS_Store
+.cache/
+.vscode/
+.idea/
+compile_commands.json
+*.swp
+*~
